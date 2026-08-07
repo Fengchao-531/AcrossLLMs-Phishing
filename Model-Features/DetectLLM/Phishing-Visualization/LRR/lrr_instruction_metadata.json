@@ -1,0 +1,28 @@
+{
+  "dataset_key": "instruction",
+  "dataset_path": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Datasets/instruction/instruction_sampled_800.csv",
+  "reference_model": "gpt2",
+  "perturbation_model": "t5-small",
+  "device": "cuda",
+  "n_perturbations": 5,
+  "pct_words_masked": 0.3,
+  "span_length": 2,
+  "buffer_size": 1,
+  "chunk_size": 20,
+  "mask_top_p": 1.0,
+  "seed": 42,
+  "score_source": "recomputed",
+  "cache_path": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/DetectLLM/Phishing-Visualization/shared/instruction_detectllm_scores.csv",
+  "method": "lrr",
+  "score_column": "score_lrr",
+  "display_name": "DetectLLM-LRR",
+  "pairings": [
+    "HU-B_vs_MG-B",
+    "HU-I_vs_MG-I",
+    "HU-B_vs_HU-I",
+    "MG-B_vs_MG-I",
+    "HU-B_vs_MG-I",
+    "HU-I_vs_MG-B"
+  ],
+  "output_dir": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/DetectLLM/Phishing-Visualization/LRR"
+}

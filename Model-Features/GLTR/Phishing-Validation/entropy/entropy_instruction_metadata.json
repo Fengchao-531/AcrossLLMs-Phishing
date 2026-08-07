@@ -1,0 +1,16 @@
+{
+  "dataset_key": "instruction",
+  "source_file": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Results/gltr_detector/predictions/instruction_predictions.csv",
+  "score_field": "mean_top10_entropy",
+  "display_name": "GLTR Top-10 Entropy",
+  "method": "entropy",
+  "pairings": [
+    "HU-B_vs_MG-B",
+    "HU-I_vs_MG-I",
+    "HU-B_vs_HU-I",
+    "MG-B_vs_MG-I",
+    "HU-B_vs_MG-I",
+    "HU-I_vs_MG-B"
+  ],
+  "output_dir": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Phishing-Validation/entropy"
+}

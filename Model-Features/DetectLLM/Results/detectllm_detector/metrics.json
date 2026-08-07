@@ -1,0 +1,184 @@
+{
+  "reference_model": "gpt2",
+  "perturbation_model": "t5-small",
+  "n_perturbations": 1,
+  "pct_words_masked": 0.3,
+  "span_length": 2,
+  "buffer_size": 1,
+  "datasets": {
+    "instruction": {
+      "rows": 2,
+      "machine_rows": 1,
+      "human_rows": 1,
+      "methods": {
+        "log_likelihood": {
+          "roc_auc": 1.0,
+          "threshold": -3.4444687366485596,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        },
+        "log_rank": {
+          "roc_auc": 1.0,
+          "threshold": -1.8136967420578003,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        },
+        "lrr": {
+          "roc_auc": 1.0,
+          "threshold": 1.8991425946658003,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        },
+        "npr": {
+          "roc_auc": 0.0,
+          "threshold": 1.262801127147069,
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "confusion_matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        }
+      }
+    },
+    "content": {
+      "rows": 2,
+      "machine_rows": 1,
+      "human_rows": 1,
+      "methods": {
+        "log_likelihood": {
+          "roc_auc": 1.0,
+          "threshold": -2.753392457962036,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        },
+        "log_rank": {
+          "roc_auc": 1.0,
+          "threshold": -1.3716412782669067,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        },
+        "lrr": {
+          "roc_auc": 1.0,
+          "threshold": 2.0073706599447028,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "confusion_matrix": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        },
+        "npr": {
+          "roc_auc": 0.0,
+          "threshold": 1.1792750978366888,
+          "accuracy": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "confusion_matrix": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              0
+            ]
+          ],
+          "evaluated_rows": 2,
+          "skipped_rows": 0
+        }
+      }
+    }
+  }
+}

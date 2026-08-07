@@ -1,0 +1,22 @@
+{
+  "reference_model": "gpt2",
+  "device": "cuda",
+  "feature_names": [
+    "mean_gold_logit",
+    "mean_gold_prob",
+    "mean_log_rank",
+    "mean_logit_margin"
+  ],
+  "datasets": {
+    "content": {
+      "rows": 800,
+      "human_rows": 400,
+      "machine_rows": 400
+    },
+    "instruction": {
+      "rows": 800,
+      "human_rows": 400,
+      "machine_rows": 400
+    }
+  }
+}

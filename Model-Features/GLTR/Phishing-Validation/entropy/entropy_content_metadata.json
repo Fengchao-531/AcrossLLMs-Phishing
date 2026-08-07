@@ -1,0 +1,16 @@
+{
+  "dataset_key": "content",
+  "source_file": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Results/gltr_detector/predictions/content_predictions.csv",
+  "score_field": "mean_top10_entropy",
+  "display_name": "GLTR Top-10 Entropy",
+  "method": "entropy",
+  "pairings": [
+    "HW-B_vs_MG-B",
+    "HW-P_vs_MG-P",
+    "HW-B_vs_HW-P",
+    "MG-B_vs_MG-P",
+    "HW-B_vs_MG-P",
+    "HW-P_vs_MG-B"
+  ],
+  "output_dir": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Phishing-Validation/entropy"
+}

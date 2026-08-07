@@ -1,0 +1,9 @@
+{
+  "reference_model": "gpt2",
+  "device": "cuda",
+  "instruction_dataset": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Datasets/instruction/instruction_sampled_800.csv",
+  "content_dataset": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Datasets/content/content_sampled_800.csv",
+  "batch_size": 8,
+  "max_rows": 0,
+  "scoring": "softmax probability of the observed token"
+}

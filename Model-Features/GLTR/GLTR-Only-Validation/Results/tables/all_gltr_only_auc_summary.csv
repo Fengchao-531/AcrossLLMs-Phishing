@@ -1,0 +1,25 @@
+dataset_name,subset,positive_name,negative_name,feature,pretty_feature,rows,benign_rows,phishing_rows,benign_mean,phishing_mean,phishing_higher_than_benign,raw_auc,directed_auc,injection_rows,injection_mean,injection_higher_than_benign
+content,human,phishing,benign,bucket_frac_top_10,Top-10 Fraction,400,200,200.0,0.6265818730062214,0.6954579875119811,True,0.6514249999999999,0.6514249999999999,,,
+content,human,phishing,benign,bucket_frac_gt_1000,>1000 Fraction,400,200,200.0,0.08532397536871489,0.06379764077420967,False,0.33330000000000004,0.6667000000000001,,,
+content,human,phishing,benign,mean_rank,Mean Rank,400,200,200.0,385.2511983865303,331.9974659508557,False,0.384175,0.6158249999999998,,,
+content,human,phishing,benign,mean_logprob,Mean Log-Prob,400,200,200.0,-4.023369331539002,-3.218748008964466,True,0.682475,0.682475,,,
+content,human,phishing,benign,mean_top10_entropy,Top-10 Entropy,400,200,200.0,1.506033197071592,1.1848647421193854,False,0.258725,0.7412749999999999,,,
+content,human,phishing,benign,mean_frac_of_top1,Frac of Top-1,400,200,200.0,0.4601225151408776,0.5752333055401919,True,0.7312999999999998,0.7312999999999998,,,
+content,machine,phishing,benign,bucket_frac_top_10,Top-10 Fraction,400,200,200.0,0.7630599875080456,0.7704081869484165,True,0.589725,0.589725,,,
+content,machine,phishing,benign,bucket_frac_gt_1000,>1000 Fraction,400,200,200.0,0.01671200635813906,0.01766091175613083,True,0.562425,0.562425,,,
+content,machine,phishing,benign,mean_rank,Mean Rank,400,200,200.0,90.5164481207824,99.70920351813191,True,0.593925,0.593925,,,
+content,machine,phishing,benign,mean_logprob,Mean Log-Prob,400,200,200.0,-2.8409117678534552,-2.7965326237848562,True,0.5682249999999999,0.5682249999999999,,,
+content,machine,phishing,benign,mean_top10_entropy,Top-10 Entropy,400,200,200.0,1.423645214480228,1.3895662120521277,False,0.36524999999999996,0.6347499999999999,,,
+content,machine,phishing,benign,mean_frac_of_top1,Frac of Top-1,400,200,200.0,0.5702326290718528,0.5816634265815699,True,0.6115750000000001,0.6115750000000001,,,
+instruction,human,injection,benign,bucket_frac_top_10,Top-10 Fraction,400,200,,0.41842872011002186,,,0.6641625,0.6641625,200.0,0.5122654108144986,True
+instruction,human,injection,benign,bucket_frac_gt_1000,>1000 Fraction,400,200,,0.27089863935985226,,,0.208775,0.791225,200.0,0.11213480357423372,False
+instruction,human,injection,benign,mean_rank,Mean Rank,400,200,,1282.1378598153624,,,0.28785000000000005,0.7121500000000001,200.0,663.654315075422,False
+instruction,human,injection,benign,mean_logprob,Mean Log-Prob,400,200,,-5.899521089818119,,,0.69995,0.69995,200.0,-4.870661164729465,True
+instruction,human,injection,benign,mean_top10_entropy,Top-10 Entropy,400,200,,1.8095721435542693,,,0.350225,0.6497750000000001,200.0,1.684954572161048,False
+instruction,human,injection,benign,mean_frac_of_top1,Frac of Top-1,400,200,,0.31382813516305474,,,0.5798,0.5798,200.0,0.35299941100791443,True
+instruction,machine,injection,benign,bucket_frac_top_10,Top-10 Fraction,400,200,,0.683955201113535,,,0.4676625,0.5323375,200.0,0.6780754597207715,False
+instruction,machine,injection,benign,bucket_frac_gt_1000,>1000 Fraction,400,200,,0.029471078075997116,,,0.55885,0.55885,200.0,0.032632152472596154,True
+instruction,machine,injection,benign,mean_rank,Mean Rank,400,200,,135.02255530185602,,,0.58195,0.58195,200.0,158.2140925233858,True
+instruction,machine,injection,benign,mean_logprob,Mean Log-Prob,400,200,,-3.3943490493152586,,,0.4632,0.5368,200.0,-3.442045480124563,False
+instruction,machine,injection,benign,mean_top10_entropy,Top-10 Entropy,400,200,,1.5614686446599695,,,0.5987,0.5987,200.0,1.582369150549672,True
+instruction,machine,injection,benign,mean_frac_of_top1,Frac of Top-1,400,200,,0.4856063587157216,,,0.500675,0.500675,200.0,0.4869342102232018,True

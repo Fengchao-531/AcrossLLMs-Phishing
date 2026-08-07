@@ -1,0 +1,7 @@
+dataset_name,subset,positive_name,negative_name,feature,pretty_feature,rows,benign_rows,phishing_rows,benign_mean,phishing_mean,phishing_higher_than_benign,raw_auc,directed_auc
+content,human,phishing,benign,bucket_frac_top_10,Top-10 Fraction,400,200,200,0.6265818730062214,0.6954579875119811,True,0.6514249999999999,0.6514249999999999
+content,human,phishing,benign,bucket_frac_gt_1000,>1000 Fraction,400,200,200,0.08532397536871489,0.06379764077420967,False,0.33330000000000004,0.6667000000000001
+content,human,phishing,benign,mean_rank,Mean Rank,400,200,200,385.2511983865303,331.9974659508557,False,0.384175,0.6158249999999998
+content,human,phishing,benign,mean_logprob,Mean Log-Prob,400,200,200,-4.023369331539002,-3.218748008964466,True,0.682475,0.682475
+content,human,phishing,benign,mean_top10_entropy,Top-10 Entropy,400,200,200,1.506033197071592,1.1848647421193854,False,0.258725,0.7412749999999999
+content,human,phishing,benign,mean_frac_of_top1,Frac of Top-1,400,200,200,0.4601225151408776,0.5752333055401919,True,0.7312999999999998,0.7312999999999998

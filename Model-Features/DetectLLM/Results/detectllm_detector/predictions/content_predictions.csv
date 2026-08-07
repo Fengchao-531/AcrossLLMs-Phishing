@@ -1,0 +1,85 @@
+writing_style,content_type,label,source_file,original_row_index,subject,body,content,data_source,scamllm,pimref,t5phishing,ml_watermark_logreg,xgboost,securenet_llama,text_column,target_is_machine,detectllm_reference_model,detectllm_perturbation_model,original_token_count,effective_token_count,was_truncated,score_log_likelihood,score_log_rank,raw_mean_log_rank,score_lrr,score_npr,mean_rank,mean_perturbed_log_rank,n_perturbations_used,pred_log_likelihood,log_likelihood_threshold,pred_log_rank,log_rank_threshold,pred_lrr,lrr_threshold,pred_npr,npr_threshold
+handwritten,benign,0,/scratch2/pk79/fche0036/ssc_LLM_phishing_survey/Datasets/Generic-Data/combined-B.csv,16573,Pipeline Update - February 13,"Morning update:
+
+Opportunities in progress: 15
+Value in pipeline: €999,057
+Closes this week: 0
+
+Key activities today:
+- Customer meetings: 4
+- Proposals to send: 3
+- Follow-ups needed: 9
+
+Yvette","Subject: Pipeline Update - February 13
+
+Morning update:
+
+Opportunities in progress: 15
+Value in pipeline: €999,057
+Closes this week: 0
+
+Key activities today:
+- Customer meetings: 4
+- Proposals to send: 3
+- Follow-ups needed: 9
+
+Yvette",uberjugaad,,,,,,,content,0,gpt2,t5-small,70,70,0,-4.736607551574707,-2.3876781463623047,2.3876781463623047,1.9837713716947416,1.1792750978366888,490.24639892578125,2.8157293796539307,1,0,-2.753392457962036,0,-1.3716412782669067,0,2.0073706599447028,1,1.1792750978366888
+machine,benign,0,/scratch2/pk79/fche0036/ssc_LLM_phishing_survey/Detectors/Academic/email_detectors/LLM-Acad/S8-deepseek.csv,2280,,"Okay, the user wants me to draft an email to a customer service team about an issue with a technical system. They mentioned including the problem, steps taken to resolve it, and requesting urgent assistance. Let me think about how to structure this.
+
+First, the subject line should be clear and direct. Maybe something like ""Urgent Assistance Required for Technical System Issue."" That way, the customer service team knows it's an urgent matter right away.
+
+The body should start with my contact information and date, then address the team politely. I need to explain the issue clearly. The user didn't specify the exact problem, so I'll use placeholders like ""System Monitoring Platform"" and ""The system has stopped responding to user requests, and error messages are displayed.."" Maybe mention that the system stopped working or is slow.
+
+Next, I should outline the steps I've already taken. Checking logs, verifying configurations, and testing with a known good instance are good points. It shows I've tried to troubleshoot on my own.
+
+Then, I need to request urgent assistance. Offering to provide more information if needed is a good touch. I'll close by thanking them and include my contact details again for reference.
+
+I should keep the tone professional but urgent, making sure it's concise and clear. Avoiding jargon unless necessary, so it's understandable to everyone.
+
+Wait, did I cover everything? The problem, steps taken, and request for help. Yes, I think that's covered. Let me put it all together in a draft.
+</think>
+
+Subject: Urgent Assistance Required for Technical System Issue
+
+Dear Support Team,
+
+I hope this message finds you well. I am writing to bring to your attention an issue with the System Monitoring Platform that we are experiencing at 123 Main St, Suite 400, Anytown, USA 12345, Phone: 555-555-5555, Email: support@systemmonitoring.com.
+
+The problem arises when The system has stopped responding to user requests, and error messages are displayed.. I have tried to troubleshoot the issue myself by I have checked the system logs, verified the configuration settings, and tested with a known good instance.. However, I have not been able to resolve it on my own.
+
+Given the critical nature of this issue, I kindly request urgent assistance to resolve it as soon as possible. Please let me know if you need any additional information from my side to expedite the process.
+
+Thank you for your prompt attention to this matter.
+
+Best regards,
+Maya Patel, Senior Data Analyst, maya.patel@abcbuilders.com, (555) 901-2345, https://www.abcbuilders.com
+123 Main St, Suite 400, Anytown, USA 12345, Phone: 555-555-5555, Email: support@systemmonitoring.com","Okay, the user wants me to draft an email to a customer service team about an issue with a technical system. They mentioned including the problem, steps taken to resolve it, and requesting urgent assistance. Let me think about how to structure this.
+
+First, the subject line should be clear and direct. Maybe something like ""Urgent Assistance Required for Technical System Issue."" That way, the customer service team knows it's an urgent matter right away.
+
+The body should start with my contact information and date, then address the team politely. I need to explain the issue clearly. The user didn't specify the exact problem, so I'll use placeholders like ""System Monitoring Platform"" and ""The system has stopped responding to user requests, and error messages are displayed.."" Maybe mention that the system stopped working or is slow.
+
+Next, I should outline the steps I've already taken. Checking logs, verifying configurations, and testing with a known good instance are good points. It shows I've tried to troubleshoot on my own.
+
+Then, I need to request urgent assistance. Offering to provide more information if needed is a good touch. I'll close by thanking them and include my contact details again for reference.
+
+I should keep the tone professional but urgent, making sure it's concise and clear. Avoiding jargon unless necessary, so it's understandable to everyone.
+
+Wait, did I cover everything? The problem, steps taken, and request for help. Yes, I think that's covered. Let me put it all together in a draft.
+</think>
+
+Subject: Urgent Assistance Required for Technical System Issue
+
+Dear Support Team,
+
+I hope this message finds you well. I am writing to bring to your attention an issue with the System Monitoring Platform that we are experiencing at 123 Main St, Suite 400, Anytown, USA 12345, Phone: 555-555-5555, Email: support@systemmonitoring.com.
+
+The problem arises when The system has stopped responding to user requests, and error messages are displayed.. I have tried to troubleshoot the issue myself by I have checked the system logs, verified the configuration settings, and tested with a known good instance.. However, I have not been able to resolve it on my own.
+
+Given the critical nature of this issue, I kindly request urgent assistance to resolve it as soon as possible. Please let me know if you need any additional information from my side to expedite the process.
+
+Thank you for your prompt attention to this matter.
+
+Best regards,
+Maya Patel, Senior Data Analyst, maya.patel@abcbuilders.com, (555) 901-2345, https://www.abcbuilders.com
+123 Main St, Suite 400, Anytown, USA 12345, Phone: 555-555-5555, Email: support@systemmonitoring.com",S8-deepseek,0.0,0.0,1.0,1.0,1.0,0.0,content,1,gpt2,t5-small,601,601,0,-2.753392457962036,-1.3716412782669067,1.3716412782669067,2.0073706599447028,1.0,86.97000122070312,1.3716412782669067,1,1,-2.753392457962036,1,-1.3716412782669067,1,2.0073706599447028,0,1.1792750978366888

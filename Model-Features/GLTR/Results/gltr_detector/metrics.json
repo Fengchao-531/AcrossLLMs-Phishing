@@ -1,0 +1,62 @@
+{
+  "target_definition": "machine-vs-human_or_handwritten based on writing_style",
+  "reference_model": "gpt2",
+  "instruction": {
+    "accuracy": 0.935,
+    "precision": 0.9046511627906977,
+    "recall": 0.9725,
+    "f1": 0.9373493975903614,
+    "roc_auc": 0.9670874999999999,
+    "confusion_matrix": [
+      [
+        359,
+        41
+      ],
+      [
+        11,
+        389
+      ]
+    ],
+    "rows": 800,
+    "machine_rows": 400,
+    "human_rows": 400
+  },
+  "content": {
+    "accuracy": 0.925,
+    "precision": 0.9009433962264151,
+    "recall": 0.955,
+    "f1": 0.9271844660194175,
+    "roc_auc": 0.97358125,
+    "confusion_matrix": [
+      [
+        358,
+        42
+      ],
+      [
+        18,
+        382
+      ]
+    ],
+    "rows": 800,
+    "machine_rows": 400,
+    "human_rows": 400
+  },
+  "overall": {
+    "accuracy": 0.93,
+    "precision": 0.9028103044496487,
+    "recall": 0.96375,
+    "f1": 0.932285368802902,
+    "roc_auc": 0.9698125,
+    "confusion_matrix": [
+      [
+        717,
+        83
+      ],
+      [
+        29,
+        771
+      ]
+    ],
+    "rows": 1600
+  }
+}

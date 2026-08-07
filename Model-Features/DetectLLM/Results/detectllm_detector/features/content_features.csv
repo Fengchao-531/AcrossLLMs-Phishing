@@ -1,0 +1,3 @@
+dataset_name,row_id,text_column,target_is_machine,writing_style,detectllm_reference_model,detectllm_perturbation_model,original_token_count,effective_token_count,was_truncated,score_log_likelihood,score_log_rank,raw_mean_log_rank,score_lrr,score_npr,mean_rank,mean_perturbed_log_rank,n_perturbations_used
+content,0,content,0,handwritten,gpt2,t5-small,70,70,0,-4.736607551574707,-2.3876781463623047,2.3876781463623047,1.9837713716947416,1.1792750978366888,490.24639892578125,2.8157293796539307,1
+content,1,content,1,machine,gpt2,t5-small,601,601,0,-2.753392457962036,-1.3716412782669067,1.3716412782669067,2.0073706599447028,1.0,86.97000122070312,1.3716412782669067,1

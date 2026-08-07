@@ -1,0 +1,5 @@
+dataset_name,subset,positive_name,negative_name,feature,pretty_feature,rows,benign_rows,phishing_rows,benign_mean,phishing_mean,phishing_higher_than_benign,raw_auc,directed_auc
+content,human,phishing,benign,mean_gold_logit,Logit,400,200,200,-98.9389831272625,-91.73004734626466,True,0.70185,0.70185
+content,human,phishing,benign,mean_gold_prob,Probability,400,200,200,0.21585490231213383,0.38278532169449603,True,0.7607499999999999,0.7607499999999999
+content,human,phishing,benign,mean_log_rank,Log-Rank,400,200,200,2.2257589824681,1.792733221896465,False,0.3295,0.6705
+content,human,phishing,benign,mean_logit_margin,Margin,400,200,200,2.5498677751128778,2.038153219093006,False,0.3292999999999999,0.6707000000000001

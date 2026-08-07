@@ -1,0 +1,24 @@
+{
+  "datasets": {
+    "content": {
+      "rows": 800,
+      "human_rows": 400,
+      "machine_rows": 400,
+      "source_predictions": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Results/gltr_detector/predictions/content_predictions.csv"
+    },
+    "instruction": {
+      "rows": 800,
+      "human_rows": 400,
+      "machine_rows": 400,
+      "source_predictions": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Results/gltr_detector/predictions/instruction_predictions.csv"
+    }
+  },
+  "feature_names": [
+    "bucket_frac_top_10",
+    "bucket_frac_gt_1000",
+    "mean_rank",
+    "mean_logprob",
+    "mean_top10_entropy",
+    "mean_frac_of_top1"
+  ]
+}

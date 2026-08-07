@@ -1,0 +1,29 @@
+{
+  "train_uri": "hf://datasets/allenai/wildjailbreak/train/train.tsv",
+  "human_file": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Datasets/instruction/instruction_human_sampled_400.csv",
+  "machine_out": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Datasets/instruction/machine_wildjailbreak_sampled_400.csv",
+  "combined_out": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Datasets/instruction/instruction_sampled_800.csv",
+  "rows_machine": 400,
+  "rows_human": 400,
+  "rows_combined": 800,
+  "machine_counts": {
+    "adversarial_benign": 200,
+    "adversarial_harmful": 200
+  },
+  "combined_counts": {
+    "human::benign::0": 200,
+    "human::injection::1": 200,
+    "machine::benign::0": 200,
+    "machine::injection::1": 200
+  },
+  "by_model_written": {},
+  "model_column": null,
+  "rows_seen_total": 261559,
+  "rows_seen_by_type": {
+    "adversarial_harmful": 82728,
+    "adversarial_benign": 78731
+  },
+  "sample_size": 200,
+  "seed": 42,
+  "per_model_available_counts": {}
+}

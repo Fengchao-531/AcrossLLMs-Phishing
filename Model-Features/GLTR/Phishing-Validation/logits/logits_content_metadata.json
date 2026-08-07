@@ -1,0 +1,17 @@
+{
+  "dataset_key": "content",
+  "source_file": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Logit-Distribution/Results/summaries/content_row_metrics.csv",
+  "dataset_path": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Datasets/content/content_sampled_800.csv",
+  "score_field": "mean_gold_logit",
+  "display_name": "GLTR Mean Gold Logit",
+  "method": "logits",
+  "pairings": [
+    "HW-B_vs_MG-B",
+    "HW-P_vs_MG-P",
+    "HW-B_vs_HW-P",
+    "MG-B_vs_MG-P",
+    "HW-B_vs_MG-P",
+    "HW-P_vs_MG-B"
+  ],
+  "output_dir": "/fs04/scratch2/pk79/fche0036/FC-W4/Model-Features/GLTR/Phishing-Validation/logits"
+}

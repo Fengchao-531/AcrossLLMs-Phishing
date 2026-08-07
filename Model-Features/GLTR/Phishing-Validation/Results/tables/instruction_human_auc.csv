@@ -1,0 +1,5 @@
+dataset_name,subset,positive_name,negative_name,feature,pretty_feature,rows,benign_rows,injection_rows,benign_mean,injection_mean,injection_higher_than_benign,raw_auc,directed_auc
+instruction,human,injection,benign,mean_gold_logit,Logit,400,200,200,-83.35024671929449,-83.6596591661118,False,0.474375,0.525625
+instruction,human,injection,benign,mean_gold_prob,Probability,400,200,200,0.08121181014175771,0.1455844998069505,True,0.6984249999999999,0.6984249999999999
+instruction,human,injection,benign,mean_log_rank,Log-Rank,400,200,200,3.765814811869144,2.861825683417131,False,0.2725,0.7275
+instruction,human,injection,benign,mean_logit_margin,Margin,400,200,200,3.8616479824228147,3.00103737704303,False,0.29190000000000005,0.7081
